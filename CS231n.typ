@@ -68,3 +68,10 @@ def predict(model,test_images):
 === 1.5 Softmax损失
 #v(1em)
 1.
+
+
+
+
+
+
+test
